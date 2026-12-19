@@ -1,0 +1,22 @@
+class Solution {
+public:
+    int majorityElement(vector<int>& nums) {
+        int res;
+        int count = 0;
+
+        for (const int num : nums) {
+            if (count == 0) {
+                res = num;
+                ++count;
+            }
+            else if (num == res) {
+                ++count;
+            }
+            else {
+                --count;
+            }
+        }
+
+        return res;
+    }
+};
