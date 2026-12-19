@@ -1,0 +1,28 @@
+class MyHashMap {
+private:
+    vector<int> my_hash_map = vector<int>(10000000, -1);
+public:
+    MyHashMap() {
+        
+    }
+    
+    void put(int key, int value) {
+        my_hash_map[key] = value;
+    }
+    
+    int get(int key) {
+        return my_hash_map[key];
+    }
+    
+    void remove(int key) {
+        my_hash_map[key] = -1;
+    }
+};
+
+/**
+ * Your MyHashMap object will be instantiated and called as such:
+ * MyHashMap* obj = new MyHashMap();
+ * obj->put(key,value);
+ * int param_2 = obj->get(key);
+ * obj->remove(key);
+ */
